@@ -1,0 +1,11 @@
+Flask>=2.0
+flask-cors
+flask-mail
+mysql-connector-python
+bcrypt
+yfinance
+numpy
+pandas
+scikit-learn
+pennylane>=0.27
+pennylane-lightning
